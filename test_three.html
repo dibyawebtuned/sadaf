@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Sadaf Bridal Philosophy</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #f4efeb;
+            --text-dark: #1e1b18;
+            --text-light: #6a635d;
+            --icon: #7a6a5c;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: #fff;
+            color: var(--text-dark);
+        }
+
+        .about_sadaf_philosophy {
+            background: var(--bg);
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .about_sadaf_philosophy h1 {
+            font-family: "Playfair Display", serif;
+            font-size: 56px;
+            font-weight: 600;
+            max-width: 900px;
+            margin: 0 auto 80px;
+            line-height: 1.2;
+        }
+
+        .icon-row {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto 80px;
+        }
+
+        .icon-box {
+            text-align: center;
+        }
+
+        .icon-box i {
+            font-size: 40px;
+            color: var(--icon);
+            margin-bottom: 18px;
+        }
+
+        .icon-box h4 {
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .philosophy-text {
+            max-width: 1000px;
+            margin: auto;
+            font-size: 17px;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .philosophy-text p {
+            margin-bottom: 24px;
+        }
+
+        .signature {
+            font-weight: 500;
+            color: var(--text-dark);
+            letter-spacing: 1px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .icon-row {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .about_sadaf_philosophy h1 {
+                font-size: 36px;
+            }
+
+            .icon-row {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="about_sadaf_philosophy">
+        <h1>True beauty strives to feel beautiful for themselves</h1>
+
+        <div class="icon-row">
+            <div class="icon-box">
+                <i class="fa-solid fa-heart"></i>
+                <h4>Experience</h4>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-hourglass-half"></i>
+                <h4>Patience</h4>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-paintbrush"></i>
+                <h4>Passion</h4>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-gem"></i>
+                <h4>Refinement</h4>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-spa"></i>
+                <h4>Luxury Finish</h4>
+            </div>
+        </div>
+
+        <div class="philosophy-text">
+            <p>
+                With years of experience working on a wide range of clients—from bridal to special events—
+                Sadaf is recognised for her patience, precision, and dedication. She takes her time with every
+                client and never rushes the process.
+            </p>
+
+            <p>
+                Her work ethic is driven by genuine love for her craft. Even after years in the industry,
+                Sadaf continues to approach every appointment with care, passion, and a commitment to excellence.
+            </p>
+
+            <p class="signature">
+                Clean. Balanced. Elegant. Luxury—without looking overdone.
+            </p>
+
+            <p>
+                Whether it is for a bride, an event, or a special occasion, Sadaf’s work is designed to leave
+                clients feeling confident, polished, and truly themselves.
+            </p>
+        </div>
+    </section>
+
+</body>
+
+</html>

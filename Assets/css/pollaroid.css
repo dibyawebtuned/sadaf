@@ -1,0 +1,89 @@
+.polaroid-section {
+  padding: 80px 20px;
+  /* padding-bottom: 80px; */
+  overflow: hidden;
+}
+
+.polaroid-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.polaroid {
+  width: 300px;
+  height: 400px;
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  margin: 0 -25px;
+  transform-origin: center;
+  transition: transform 0.5s ease !important;
+  position: relative;
+}
+
+.polaroid:hover {
+  transform: scale(1.05) rotate(0deg) !important;
+  z-index: 10;
+}
+
+.photo {
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.polaroid p {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #555;
+}
+
+/* Rotation styles */
+.rotate--6 {
+  transform: rotate(-6deg) !important;
+}
+
+.rotate--3 {
+  transform: rotate(-3deg) !important;
+}
+
+.rotate-1 {
+  transform: rotate(1deg) !important;
+}
+
+.rotate-3 {
+  transform: rotate(3deg) !important;
+}
+
+.rotate-6 {
+  transform: rotate(6deg) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .polaroid-section {
+    /* border: 3px solid green; */
+    padding: 50px 10px;
+  }
+  .polaroid-wrapper {
+    flex-direction: column;
+  }
+
+  .polaroid {
+    margin: 20px 0;
+    transform: rotate(0deg);
+  }
+}

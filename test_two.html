@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>About Sadaf Bridal Studio</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #fbf9f2;
+            --card: #f2efe5;
+            --text-dark: #3a2e2a;
+            --text-light: #6b5e57;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: var(--bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .about-section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+
+        .about-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 60px;
+        }
+
+        .about-header h1 {
+            font-family: "Playfair Display", serif;
+            font-size: 42px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .about-header p {
+            font-size: 16px;
+            color: var(--text-light);
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 26px 28px;
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+        }
+
+        .card i {
+            font-size: 26px;
+            color: var(--text-dark);
+            margin-top: 4px;
+            min-width: 32px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: var(--text-light);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .about-header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="about-section">
+        <div class="about-header">
+            <h1>About Sadaf Bridal Studio</h1>
+            <p>
+                Sadaf is a professional makeup artist and hair stylist with over a decade of hands-on experience
+                in the beauty industry. Her journey began at the age of 14, deeply rooted in a family hairdressing
+                tradition, shaping her artistic and technical expertise.
+            </p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-scissors"></i>
+                <div>
+                    <h3>Early Beauty Foundation</h3>
+                    <p>
+                        Raised in a family hairdressing background, Sadaf began her career as a hairdresser,
+                        gaining deep knowledge of hair texture, structure, and styling.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-palette"></i>
+                <div>
+                    <h3>Makeup as an Art Form</h3>
+                    <p>
+                        In 2013, she transitioned fully into professional makeup artistry, combining her lifelong
+                        passion for drawing and painting with beauty.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-user-check"></i>
+                <div>
+                    <h3>Personalised Approach</h3>
+                    <p>
+                        Every face is analysed individually—skin type, undertone, facial structure, and occasion—
+                        ensuring a fully customised look.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-spa"></i>
+                <div>
+                    <h3>Signature Skin Preparation</h3>
+                    <p>
+                        A minimal professional facial is performed before every makeup session to ensure clean,
+                        hydrated skin and flawless, long-lasting results.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-gem"></i>
+                <div>
+                    <h3>Calm & Detail-Focused</h3>
+                    <p>
+                        Known for patience and precision, Sadaf avoids one-style-fits-all techniques,
+                        enhancing natural beauty with balance and elegance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

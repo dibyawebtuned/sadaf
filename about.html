@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadaf Bridal</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Bootstrap CSS (Bootstrap 5) -->
+    <link rel="stylesheet" href="Assets/css/bootstrap.min.css">
+
+    <script id="setmore_script" type="text/javascript"
+        src="https://assets.setmore.com/integration/static/setmoreIframeLive.js"></script>
+
+    <script src="https://elfsightcdn.com/platform.js" async></script>
+
+
+    <!-- Inter google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="Assets/css/animation.css">
+
+    <link rel="stylesheet" href="Assets/css/style.css">
+    <link rel="stylesheet" href="Assets/css/portfolio.css">
+
+    <link rel="stylesheet" href="Assets/css/about.css">
+    <link rel="stylesheet" href="Assets/css/pollaroid.css">
+
+
+    <!-- Lightbox CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+
+
+
+
+
+<body>
+    <!-- ========================== NAVIGATION BAR STARTS HERE =============================-->
+    <header class="shadow-sm bg-white navigation-bar">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white ">
+
+            <!-- Mobile Logo -->
+            <div class="d-lg-none">
+                <a class="navbar-brand" href="index.html">
+                    <img src="Assets/images/Logo.png" alt="logo" width="100">
+                </a>
+            </div>
+
+            <!-- Mobile Call Button (Navbar Only) -->
+            <div class="d-lg-none mobile-call-nav">
+                <a href="tel:+61435861880" class="call-btn">
+                    Call Now
+                </a>
+            </div>
+
+            <!-- Hamburger (Mobile only) -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideNav"
+                aria-controls="sideNav" aria-label="Open menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                    <!-- Left Nav -->
+                    <div class="nav-left gap-3">
+                        <li class="nav-item"><a class="nav-link" href="index.html#hero">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Sadaf</a></li>
+
+                        <!-- Service Dropdown -->
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle" href="#service" id="servicesMenu" role="button">
+                                Services
+                            </a>
+
+                            <div class="dropdown-menu w-100" aria-labelledby="servicesMenu">
+                                <div class="row dropdown-menu-service-row">
+
+                                    <!-- LEFT COLUMN -->
+                                    <div class="col-md-5 dropdown-menu-service-col">
+                                        <h6 class="fw-bold service-tab active" data-target="Makeup">Makeup</h6>
+                                        <h6 class="fw-bold service-tab" data-target="Hair">Hair</h6>
+                                        <h6 class="fw-bold service-tab" data-target="Skincare">Skincare</h6>
+                                    </div>
+
+                                    <!-- RIGHT COLUMN -->
+                                    <div class="col-md-7 dropdown-menu-service-detail Makeup active">
+                                        <h6 class="fw-bold">Bridal Makeup</h6>
+                                        <p>Flawless bridal glam with facial prep for a lasting glow.</p>
+                                        <h6 class="fw-bold">Occasional Makeup</h6>
+                                        <p>Event-ready makeup with quick facial prep for a fresh finish.</p>
+                                        <h6 class="fw-bold">Formal Look</h6>
+                                        <p>Photo-ready formal makeup with facial prep for long wear.</p>
+                                    </div>
+
+                                    <div class="col-md-7 dropdown-menu-service-detail Hair">
+                                        <h6 class="fw-bold">Hairstyling</h6>
+                                        <p>Elegant, long-lasting hairstyles tailored to your look, smooth, secure, and
+                                            photo-ready.</p>
+                                        <h6 class="fw-bold">Blow Dry</h6>
+                                        <p>A fresh, bouncy blow-dry for a sleek, polished finish with lasting volume.
+                                        </p>
+                                        <h6 class="fw-bold">Curls</h6>
+                                        <p>Beautiful, long-wear curls styled to suit you, soft waves or defined curls
+                                            that hold.</p>
+                                    </div>
+
+                                    <div class="col-md-7 dropdown-menu-service-detail Skincare">
+                                        <h6 class="fw-bold">Facials</h6>
+                                        <p>Glow-boosting facials for clean, healthy skin.</p>
+                                        <h6 class="fw-bold">Deep Cleansing</h6>
+                                        <p>Deep pore cleanse for a fresh, clear complexion.</p>
+                                        <h6 class="fw-bold">Anti-Aging</h6>
+                                        <p>Firming facial to smooth and refresh tired skin.</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </li>
+
+
+                        <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQs</a></li>
+                    </div>
+
+                    <!-- Center Logo -->
+                    <div class="nav-ceter gap-3">
+                        <li>
+                            <a class="navbar-brand" href="index.html">
+                                <img src="Assets/images/Logo.png" alt="logo" width="120">
+                            </a>
+                        </li>
+                    </div>
+
+                    <!-- Right Nav -->
+                    <div class="nav-right gap-4">
+                        <div class="nav-item-right d-flex gap-4">
+                            <!-- Reserved for future links -->
+                        </div>
+
+                        <div class="nav-logo-social-box d-flex gap-3">
+                            <li class="nav-logo-social">
+                                <a href="https://www.facebook.com/people/Sadaf-Bridal/61582936997403/#">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li class="nav-logo-social">
+                                <a href="https://www.instagram.com/sadafbridal.co">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li class="nav-logo-social">
+                                <a href="https://www.tiktok.com/@sadafbridal.co">
+                                    <i class="fa-brands fa-tiktok"></i>
+                                </a>
+                            </li>
+                        </div>
+
+                        <!-- Desktop Call Button -->
+                        <div>
+                            <a href="tel:+61435861880" class="call-btn desktop-call-btn">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+61435861880</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========================== OFFCANVAS SIDE NAV  =============================-->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="sideNav" aria-labelledby="sideNavLabel">
+        <div class="offcanvas-header">
+            <button type="button" class="sidenav-btn-x" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html#hero">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Sadaf</a></li>
+
+                <li class="nav-item">
+                    <button class="nav-link service-link-arrow btn btn-link" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#servicesCollapse">
+                        Services <i class="fa-solid fa-angle-right"></i>
+                    </button>
+                    <div class="sidebar-collapse collapse" id="servicesCollapse">
+                        <ul class="list-unstyled ps-2">
+                            <li><a class="sidebar-link" href="#">Makeup</a></li>
+                            <li><a class="sidebar-link" href="#">Hair</a></li>
+                            <li><a class="sidebar-link" href="#">Skincare</a></li>
+                        </ul>
+                    </div>
+                </li>
+
+
+                <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQs</a></li>
+            </ul>
+
+            <div class="side-nav-social d-flex gap-3 mt-3">
+                <a href="https://www.facebook.com/people/Sadaf-Bridal/61582936997403/#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/sadafbridal.co">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@sadafbridal.co">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- ========================== NAVIGATION BAR ENDS HERE =============================-->
+
+
+
+    <!-- ========================== ABOUT SADAF STARTS ========================== -->
+    <div>
+        <section class="about_sadaf">
+            <div class="about_sadaf_inner">
+
+                <div class="about_sadaf_header">
+                    <span class="about_sadaf_header_dot"></span>
+                    <h2 class="about_sadaf_header_title" data-aos="fade-up">About Sadaf</h2>
+                </div>
+
+                <div class="about_sadaf_main_content">
+                    <div class="about_sadaf_content" data-aos="fade-up" data-aos-delay="100">
+                        <p>
+                            Sadaf is a professional makeup artist and hair stylist with over a decade of hands-on
+                            experience
+                            in the beauty industry. Her journey into beauty did not begin by chance—it started early and
+                            was
+                            deeply rooted in family tradition. From the age of 14, Sadaf was already immersed in the
+                            beauty
+                            world, growing up in a family hairdressing background. Beginning her career as a hairdresser
+                            gave her a strong understanding of hair texture, structure, and styling—skills that continue
+                            to
+                            influence her work today.
+                        </p>
+
+                        <p>
+                            In 2013, Sadaf transitioned fully into professional makeup artistry. With a lifelong passion
+                            for
+                            drawing and painting, makeup became a natural extension of her creativity. To her, makeup is
+                            not
+                            just application—it is art, balance, and precision.
+                        </p>
+                    </div>
+                </div>
+
+                <!--  -->
+                <!-- <div class="about_sadaf_image" data-aos="fade-up" data-aos-delay="150">
+                        <div class="side-img left">
+                            <img src="Assets/images/art_one.png" alt="Model Left">
+                        </div>
+
+                        <div class="product-box">
+                            <img src="Assets/images/about-us.avif" alt="Cream Jar">
+                        </div>
+
+                        <div class="side-img right">
+                            <img src="Assets/images/art_two.png" alt="Model Right">
+                        </div>
+                    </div> -->
+
+            </div>
+
+            <section class="polaroid-section">
+                <div class="polaroid-wrapper">
+
+                    <div class="polaroid rotate--6">
+                        <div class="photo">
+                            <img src="Assets/images/art_one.png" alt="Birthday">
+                        </div>
+                        <!-- <p>BIRTHDAYS ARE SPECIAL</p> -->
+                    </div>
+
+                    <div class="polaroid rotate--3">
+                        <div class="photo">
+                            <img src="Assets/images/art_two.png" alt="Conference">
+                        </div>
+                        <!-- <p>CONFERENCES THAT INSPIRE</p> -->
+                    </div>
+
+                    <div class="polaroid rotate-1">
+                        <div class="photo">
+                            <img src="Assets/images/latest_two.jpeg" alt="Music">
+                        </div>
+                        <!-- <p>MUSIC IS THE UNIVERSAL LANGUAGE</p> -->
+                    </div>
+
+                    <div class="polaroid rotate-3">
+                        <div class="photo">
+                            <img src="Assets/images/latest_three.jpeg" alt="Places">
+                        </div>
+                        <!-- <p>PLACES THAT TAKE YOUR BREATH</p> -->
+                    </div>
+
+                    <div class="polaroid rotate-6">
+                        <div class="photo">
+                            <img src="Assets/images/latest_four.jpeg" alt="Wedding">
+                        </div>
+                        <!-- <p>WEDDINGS TO REMEMBER</p> -->
+                    </div>
+
+                </div>
+            </section>
+        </section>
+
+        <section class="about_sadaf_philosophy">
+            <div class="about_sadaf">
+                <div class="about-header">
+                    <h1>About Sadaf Bridal Studio</h1>
+                    <p>
+                        Sadaf is a professional makeup artist and hair stylist with over a decade of hands-on experience
+                        in the beauty industry. Her journey began at the age of 14, deeply rooted in a family
+                        hairdressing
+                        tradition, shaping her artistic and technical expertise.
+                    </p>
+                </div>
+
+                <div class="sadaf_image_philosophy">
+                    <div class="sadaf_image">
+                        <img src="Assets/images/about-us copy.jpg" alt="">
+                    </div>
+
+                    <div class="cards">
+                        <div class="card">
+                            <i class="fa-solid fa-scissors"></i>
+                            <div class="card_content">
+                                <h3>Early Beauty Foundation</h3>
+                                <p>
+                                    Raised in a family hairdressing background, Sadaf began her career as a hairdresser,
+                                    gaining deep knowledge of hair texture and structure.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <i class="fa-solid fa-palette"></i>
+                            <div class="card_content">
+                                <h3>Makeup as an Art Form</h3>
+                                <p>
+                                    In 2013, she transitioned fully into professional makeup artistry, combining her
+                                    lifelong
+                                    passion for drawing and painting with beauty.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <i class="fa-solid fa-user-check"></i>
+                            <div class="card_content">
+                                <h3>Personalised Approach</h3>
+                                <p>
+                                    Every face is analysed individually—skin type, undertone, facial structure, and
+                                    occasion—
+                                    ensuring a fully customised look.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <i class="fa-solid fa-spa"></i>
+                            <div class="card_content">
+                                <h3>Signature Skin Preparation</h3>
+                                <p>
+                                    A minimal professional facial is performed before every makeup session to ensure
+                                    clean,
+                                    hydrated skin and flawless, long-lasting results.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <i class="fa-solid fa-gem"></i>
+                            <div class="card_content">
+                                <h3>Calm & Detail-Focused</h3>
+                                <p>
+                                    Known for patience and precision, Sadaf avoids one-style-fits-all techniques,
+                                    enhancing natural beauty with balance and elegance.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about_sadaf_expereience">
+            <div class="about_sadaf">
+                <div class="about_sadaf_expereience_header">
+                    <h1>Experience, Patience & Passion</h1>
+                </div>
+
+                <div class="about_sadaf_expereience_content_main">
+                    <div class="about_sadaf_expereience_content">
+                        <p>
+                            With years of experience working on a wide range of clients—from bridal to special
+                            events—Sadaf is recognised for her patience, precision, and dedication. She takes her time
+                            with every client and does not rush the process.
+                            Her work ethic is driven by genuine love for her craft. Even after years in the industry,
+                            Sadaf continues to approach every appointment with care, passion, and a commitment to
+                            excellence.
+                        </p>
+                    </div>
+
+                    <div class="about_sadaf_expereience_content_image">
+                        <img src="Assets/images/terms-condition-banner.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about_sadaf_standards">
+            <div class="about_sadaf">
+                <div class="about_sadaf_standards_header">
+                    <h1>The Sadaf Bridal Standard</h1>
+                </div>
+
+                <div class="about_sadaf_standards_main_content">
+                    <div class="features">
+
+                        <div class="feature">
+                            <i class="fa-solid fa-feather"></i>
+                            <p>Refined Artistry</p>
+                        </div>
+
+                        <div class="feature">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                            <p>Balanced Elegance</p>
+                        </div>
+
+                        <div class="feature">
+                            <i class="fa-solid fa-droplet"></i>
+                            <p>Skin-First Approach</p>
+                        </div>
+
+                        <div class="feature">
+                            <i class="fa-solid fa-gem"></i>
+                            <p>Luxury Without Excess</p>
+                        </div>
+
+                        <div class="feature">
+                            <i class="fa-solid fa-heart"></i>
+                            <p>Confidence-Driven Beauty</p>
+                        </div>
+
+                    </div>
+
+                    <div class="section_description">
+                        <p class="section-description">
+                            The goal of Sadaf Bridal is not transformation into someone else. The goal is
+                            refinement—bringing
+                            out the best, most confident version of each client. Clean. Balanced. Elegant. Luxury,
+                            without
+                            looking overdone. Whether it is for a bride, an event, or a special occasion, Sadaf’s work
+                            is
+                            designed to leave clients feeling confident, polished, and truly themselves.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section class="sadaf_collections">
+            <div class="about_sadaf">
+                <div class="sadaf_collections_header">
+                    <h1>Sadaf's Collections</h1>
+                </div>
+
+                <div class="sadaf_collections_main_content">
+                    <a href="Assets/images/latest_one.jpeg" data-lightbox="sadaf-gallery"
+                        data-title="Sadaf Bridal Collection">
+                        <img src="Assets/images/latest_one.jpeg" alt="Collections_one">
+                    </a>
+
+                    <a href="Assets/images/latest_two.jpeg" data-lightbox="sadaf-gallery"
+                        data-title="Sadaf Bridal Collection">
+                        <img src="Assets/images/latest_two.jpeg" alt="Collections_two">
+                    </a>
+
+                    <a href="Assets/images/latest_three.jpeg" data-lightbox="sadaf-gallery"
+                        data-title="Sadaf Bridal Collection">
+                        <img src="Assets/images/latest_three.jpeg" alt="Collections_three">
+                    </a>
+
+                    <a href="Assets/images/latest_four.jpeg" data-lightbox="sadaf-gallery"
+                        data-title="Sadaf Bridal Collection">
+                        <img src="Assets/images/latest_four.jpeg" alt="Collections_four">
+                    </a>
+                </div>
+            </div>
+        </section> -->
+    </div>
+    <!-- ========================== ABOUT SADAF ENDS ========================== -->
+
+
+
+
+
+    <!-- ========================== VIDEO Section STARTS HERE =============================-->
+
+    <!-- <section class="portfolio-video-section">
+        <div class=" portfolio-video-container">
+
+            <div class="portfolio-header">
+                <h1>Real Clients. Real Glow</h1>
+            </div>
+
+
+            <div class="row portfolio-row">
+
+
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="portfolio-video portfolio-video-item">
+                        <video class="hero-video" autoplay muted loop playsinline>
+                            <source src="Assets/video/IMG_0395.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                    </div>
+                </div>
+
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="portfolio-video portfolio-video-item">
+                        <video class="hero-video" autoplay muted loop playsinline>
+                            <source src="Assets/video/IMG_0397.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="portfolio-video portfolio-video-item">
+                        <video class="hero-video" autoplay muted loop playsinline>
+                            <source src="Assets/video/IMG_1373.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                    </div>
+                </div>
+
+
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="portfolio-video portfolio-video-item">
+                        <video class="hero-video" autoplay muted loop playsinline>
+                            <source src="Assets/video/IMG_1752.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                    </div>
+                </div>
+
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="portfolio-video portfolio-video-item">
+                        <video class="hero-video" autoplay muted loop playsinline>
+                            <source src="Assets/video/IMG_1795.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="portfolio-video portfolio-video-item">
+                        <video class="hero-video" autoplay muted loop playsinline>
+                            <source src="Assets/video/make-up-vid.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- <div class="video-overlay" id="videoOverlay">
+        <button class="overlay-close"><i class="fa-solid fa-xmark"></i></button>
+
+        <button class="overlay-nav prev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <video id="overlayVideo" controls></video>
+
+        <button class="overlay-nav next">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div> -->
+
+
+    <!-- <script>
+        const videoItems = document.querySelectorAll('.portfolio-video-item video');
+        const overlay = document.getElementById('videoOverlay');
+        const overlayVideo = document.getElementById('overlayVideo');
+        const closeBtn = document.querySelector('.overlay-close');
+        const prevBtn = document.querySelector('.overlay-nav.prev');
+        const nextBtn = document.querySelector('.overlay-nav.next');
+
+        let currentIndex = 0;
+
+        videoItems.forEach((video, index) => {
+            video.addEventListener('click', () => {
+                currentIndex = index;
+                openVideo();
+            });
+        });
+
+        function openVideo() {
+            overlay.classList.add('active');
+            overlayVideo.src = videoItems[currentIndex].querySelector('source').src;
+            overlayVideo.muted = false;
+            overlayVideo.play();
+        }
+
+        closeBtn.addEventListener('click', closeOverlay);
+        overlay.addEventListener('click', e => {
+            if (e.target === overlay) closeOverlay();
+        });
+
+        function closeOverlay() {
+            overlay.classList.remove('active');
+            overlayVideo.pause();
+            overlayVideo.src = '';
+        }
+
+        prevBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            currentIndex = (currentIndex - 1 + videoItems.length) % videoItems.length;
+            openVideo();
+        });
+
+        nextBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            currentIndex = (currentIndex + 1) % videoItems.length;
+            openVideo();
+        });
+    </script> -->
+
+
+    <!-- ========================== VIDEO Section ENDS HERE =============================-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ========================== Instagram-section STARTS HERE =============================-->
+
+    <!-- <section class="instagram-section">
+        <div class="container">
+            <div class="elfsight-app-a873f56b-b44f-4a53-9034-7d7bd6faed1a" data-elfsight-app-lazy>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- ========================== Instagram-section ENDS HERE =============================-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ========================== FOOTER Section STARTS HERE =============================-->
+
+    <footer id="footer" class="footer-section">
+        <div class=" footer-container">
+            <div class="row gy-4">
+
+                <!-- Brand -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-brand">
+                        <img src="Assets/images/Logo.png" alt="footer logo">
+                        <p>
+                            Enhancing natural beauty through flawless makeup,
+                            bridal styling, photography, and complete beauty care.
+                        </p>
+                        <div class="footer-logo-social-box d-flex gap-4">
+                            <li class="footer-logo-social"><a
+                                    href="https://www.facebook.com/people/Sadaf-Bridal/61582936997403/#"><i
+                                        class="fa-brands fa-facebook-f"></i></a></li>
+                            <li class="footer-logo-social"><a href="https://www.instagram.com/sadafbridal.co"><i
+                                        class="fa-brands fa-instagram"></i></a></li>
+                            <li class="footer-logo-social"><a href="https://www.tiktok.com/@sadafbridal.co"><i
+                                        class="fa-brands fa-tiktok"></i></a></li>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-6">
+                    <h5 class="footer-title">Quick links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="about.html">About Sadaf</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="termsandconditions.html">Terms and Conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-2 col-6">
+                    <h5 class="footer-title">Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Makeup</a></li>
+                        <li><a href="#">Hair</a></li>
+                        <li><a href="#">Skin Care</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Contact -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Contact</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-envelope"></i> sadafbridal2@gmail.com</li>
+                        <li> <i class="fa-solid fa-location-dot"></i>Lakeside Parade, Jordan Springs NSW, Australia</li>
+                    </ul>
+
+                    <div class="footer_contact_button">
+                        <a href="tel:+61435861880" class="call-btn">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+61435861880</span>
+                        </a>
+                    </div>
+                </div>
+
+
+
+                <!-- Instagram -->
+                <div class="col-lg-3 col-md-12">
+                    <h5 class="footer-title">Featured on Insta</h5>
+                    <div class="insta-grid">
+                        <a href="https://www.instagram.com/sadafbridal.co" class="insta-item">
+                            <img src="Assets/images/insta-1.avif" alt="">
+                            <span class="insta-icon">
+                                <i class="fa-brands fa-instagram"></i>
+                            </span>
+                        </a>
+
+                        <a href="https://www.instagram.com/sadafbridal.co" class="insta-item">
+                            <img src="Assets/images/insta-2.avif" alt="">
+                            <span class="insta-icon">
+                                <i class="fa-brands fa-instagram"></i>
+                            </span>
+                        </a>
+
+                        <a href="https://www.instagram.com/sadafbridal.co" class="insta-item">
+                            <img src="Assets/images/insta-3.avif" alt="">
+                            <span class="insta-icon">
+                                <i class="fa-brands fa-instagram"></i>
+                            </span>
+                        </a>
+
+                        <a href="https://www.instagram.com/sadafbridal.co" class="insta-item">
+                            <img src="Assets/images/insta-4.avif" alt="">
+                            <span class="insta-icon">
+                                <i class="fa-brands fa-instagram"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-divider">
+
+            <p class="footer-bottom">
+                All Rights Reserved. Designed By <a href="https://www.murphystechnology.com.au/">Murphy’s Technology
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- ========================== FOOTER Section ENDS HERE =============================-->
+
+
+
+    <!-- Instagram Widget -->
+    <a href="https://www.instagram.com/sadafbridal.co" target="_blank" class="instagram-widget" aria-label="Instagram">
+        <img src="Assets/images/svg/share.png" alt="">
+    </a>
+
+
+
+
+
+
+
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Your custom JS -->
+    <script src="Assets/js/script.js"></script>
+
+
+
+    <!-- for smooth scroll -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+
+                if (targetId.length > 1) {
+                    e.preventDefault();
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+
+                    // Close Bootstrap offcanvas (mobile menu)
+                    const offcanvas = document.querySelector('.offcanvas.show');
+                    if (offcanvas) {
+                        const bsOffcanvas = bootstrap.Offcanvas.getInstance(offcanvas);
+                        if (bsOffcanvas) bsOffcanvas.hide();
+                    }
+                }
+            });
+        });
+    </script>
+
+
+    <!-- Lightbox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // Animation duration in ms
+            once: true,     // Whether animation should happen only once
+            easing: 'ease-in-out', // Easing for animations
+        });
+    </script>
+</body>
+
+</html>
